@@ -1,1 +1,1 @@
-[January 16, 2015](https://github.com/cfudge/ClassDiscuss/wiki/Meeting-Minutes)
+[January 16, 2015](https://github.com/cfudge/ClassDiscuss/wiki/Meeting-Minutes---January-16,-2015)
