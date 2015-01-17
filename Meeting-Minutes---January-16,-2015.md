@@ -1,8 +1,5 @@
-#Meeting Minutes
-##January 16, 2015
-
-Present: Kelsey Wicentowich, Cole Fudge, Valerie Sawyer, Nhu Bui, Nancy Pham-Nguyen,  
- 
+**Present**   
+Kelsey Wicentowich, Cole Fudge, Valerie Sawyer, Nhu Bui, Nancy Pham-Nguyen,  
 Ken Wong, Zhaochen Guo
 
 **Agenda Items**  
