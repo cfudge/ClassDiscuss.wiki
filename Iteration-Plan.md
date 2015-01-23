@@ -1,1 +1,29 @@
-fffffffffffffffffffffffffffffff
+| Iteration Plan |                                                                                                                        | Planned/Estimate |     |        | Actual |     |        |
+|----------------|------------------------------------------------------------------------------------------------------------------------|------------------|-----|--------|--------|-----|--------|
+| Milestone      | Activity                                                                                                               | Start            | End | Effort | Start  | End | Effort |
+| Iteration 1    | As a user, I want to be able to navigate the app using an intuitive interface                                          |                  |     | 5      |        |     |        |
+|                | As a Developer, I would like to learn about the google engine                                                          |                  |     | 3      |        |     |        |
+|                | As a Developer, I would like to learn about google API                                                                 |                  |     | 3      |        |     |        |
+| Iteration 2    | As a user, I want to be able to log in to the app using my University of Alberta email address.                        |                  |     | 10     |        |     |        |
+|                | As a user, I want to be able to choose a class for my brainstorm                                                       |                  |     | 1      |        |     |        |
+|                | As a user, I want to be able to create a brainstorm(a study session)                                                   |                  |     | 5      |        |     |        |
+|                | As a user, I want to be able to set the number of people that can participate in my brainstorm                         |                  |     | 1      |        |     |        |
+|                | As a user, I want to be able to leave a brainstorm I am in                                                             |                  |     | 3      |        |     |        |
+|                | As a user, I want to be able to set my username                                                                        |                  |     | 1      |        |     |        |
+| Iteration 3    | As a user, I want to be able to search a list of classes available using a search bar.                                 |                  |     | 1      |        |     |        |
+|                | As a user, I want to be able to set a location for my brainstorm                                                       |                  |     | 1      |        |     |        |
+|                | As a user, my brainstorms and changes should be pushed to a server and be viewable to others using the app             |                  |     | 5      |        |     |        |
+|                | As a user, I want to be able to join existing brainstorms                                                              |                  |     | 3      |        |     |        |
+|                | The system shall only let users with an ualberta account login into the app                                            |                  |     | 1      |        |     |        |
+| Iteration 4    | As a user, I want to be able to chat with other users in the same brainstorm                                           |                  |     | 10     |        |     |        |
+|                | As a user, I want to be able to change the location of my brainstorm                                                   |                  |     | 3      |        |     |        |
+|                | As a user I want to be able to set the times for the brainstorm                                                        |                  |     | 1      |        |     |        |
+|                | As a user, I want to be able to change the number of people that can join my brainstorm                                |                  |     | 1      |        |     |        |
+| Iteration 5    | As a user, I want to be able to view the location of brainstorms on a map                                              |                  |     | 8      |        |     |        |
+|                | As a user, I want to be able to report abusers of the app                                                              |                  |     | 3      |        |     |        |
+|                | The system shall limit the classes users can create brainstorms in to those classes that they are actually enrolled in |                  |     | 8      |        |     |        |
+| Iteration 6    | As a user, I want to be able to edit my profile name and image                                                         |                  |     | 5      |        |     |        |
+|                | As a user, I want to be able to post an image for my profile                                                           |                  |     | 5      |        |     |        |
+|                | As a user, I want to be able to send images through the chat                                                           |                  |     | 3      |        |     |        |
+|                | As a user, I want to be able to change my username                                                                     |                  |     | 1      |        |     |        |
+|                | As an administrator, I want to be able to ban users                                                                    |                  |     | 5      |        |     |        |
