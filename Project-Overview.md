@@ -1,1 +1,1 @@
-blank
+The goal of the system is to allow students a convenient and safe way to arrange face-to-face study sessions. ClassDiscuss will allow users to set up a "brainstorm" or study session organized by class, to which others can join through the mobile app and view the location, time or other details about the session. Users will also be able to chat with others in their brainstorm.
