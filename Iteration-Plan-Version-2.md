@@ -23,3 +23,16 @@ My-Channels screen:
 **5.** As a user, I want to activate and deactivate channels on my channels screen so that I only receive notifications from active channels. _3 points_ (Kelsey)
 
  Acceptance Criteria: The icons appear on the channels, and when clicked on, change the icon to either active or non-active. A user can only be active on the channels when they are located on campus.
+
+# Requirement Updates
+
+* Users are able to “activate/deactivate” channels to start/stop receiving notifications from them
+* Users are able to receive requests from other users
+* Users are able to accept requests from other users
+* Management requests/ feedback addressed
+* The TA wanted us to have a more detailed meeting minutes
+
+# Management requests/ feedback addressed
+* The TA wanted us to have a more detailed meeting minutes
+
+
