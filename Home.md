@@ -4,4 +4,4 @@ Welcome to the ClassDiscuss wiki!
 [Project Overview](https://github.com/cfudge/ClassDiscuss/wiki/Project-Overview)      
 [Iteration Plan](https://github.com/cfudge/ClassDiscuss/wiki/Iteration-Plan)                                                                                 
 [Iteration Plan Version 2 (Sprint 1)](https://github.com/cfudge/ClassDiscuss/wiki/Iteration-Plan-Version-2)           
-[New Requirements Document] (https://github.com/cfudge/ClassDiscuss/wiki/New-Requirements-Document)
+[Requirements Document] (https://github.com/cfudge/ClassDiscuss/wiki/New-Requirements-Document)
