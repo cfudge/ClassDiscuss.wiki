@@ -1,4 +1,4 @@
-Discussed problems with documentation:  
+* Discussed problems with documentation  
 * repository issues not updated
 * no task breakdown for iteration planning  
 * discussed progress on sprint 1  
