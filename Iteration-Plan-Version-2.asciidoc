@@ -4,7 +4,7 @@ Sprint 1
 
 1.As a user, I want to be able to log in to the app using my University of Alberta email address and my password.  8 point  (Valerie)
 
-Acceptance Criteria: There is a nice log-in screen, and only users with the University of Alberta email address can log in. There will be an option to log-in with gmail. 
+ Acceptance Criteria: There is a nice log-in screen, and only users with the University of Alberta email address can log in. There will be an option to log-in with gmail. 
 
 Tasks:
 
@@ -15,7 +15,7 @@ Tasks:
 
 2.As a user, I want to be able to view a list of all channels that I can subscribe to.. 3 points (Cole)
 
-Acceptance Criteria: For now, just have a hardcoded list of channels that are clickable, but clicking them will do nothing for now.
+ Acceptance Criteria: For now, just have a hardcoded list of channels that are clickable, but clicking them will do nothing for now.
 
 Tasks:
 
@@ -26,8 +26,7 @@ Tasks:
 
 3.As a user, I want to add/remove channels from my channels screen. 8 points (Nancy)
 
-Acceptance Criteria: 
-My-Channels screen:
+ Acceptance Criteria: My-Channels screen:
 • users can add/remove channels from the my channels (up to 5). (Nancy)
 
 Tasks:
@@ -40,7 +39,7 @@ Tasks:
 
 4.As a user, I want to be able to change my default username (which is their ccid) from my profile page. 8 points (Nhu)
 
-Acceptance Criteria: There is a user creation screen. users can fill in their information, save it, and are able to edit their information. For now, the only information needed is the username, the user’s email address(with a check box for privacy or public), 
+ Acceptance Criteria: There is a user creation screen. users can fill in their information, save it, and are able to edit their information. For now, the only information needed is the username, the user’s email address(with a check box for privacy or public), 
 
 Tasks:
 
