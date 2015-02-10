@@ -8,7 +8,7 @@ Acceptance Criteria: There is a nice log-in screen, and only user with the Unive
 
 Acceptance Criteria: For now, just have a hardcoded list of connections that are clickable, but clicking them will do nothing for now.
 
-**3.** As a user, I want to add/remove channels from my channels screen. _10 point_ (Nancy)
+**3.** As a user, I want to add/remove channels from my channels screen. _8 point_ (Nancy)
 
 Acceptance Criteria: 
 
