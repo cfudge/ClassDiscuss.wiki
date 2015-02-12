@@ -1,3 +1,15 @@
+**Story Points**          
+1 = 1 hour aka 1 day             
+3 = 5 hours aka ½ week                   
+5 = 10 hours aka 1week                 
+8 = 15 hours aka 1 ½ week               
+10 =20 hours aka 2 weeks
+
+**Priority**
+H- High
+M-Medium
+L- Low
+
 | Iteration Plan | Activity  | Priority |    Story Point     |      
 |----------------|------------------------------------------------------------------------------------------------------------------------|------------------|-----|--------|--------|-----|--------|
 |                  |                                                                                                              
