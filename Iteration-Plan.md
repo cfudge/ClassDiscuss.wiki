@@ -1,29 +1,29 @@
-| Iteration Plan |                                                                                                                        | Planned/Estimate |     |        | Actual |     |        |
+| Iteration Plan | Activity  | Priority |    Story Point     |      
 |----------------|------------------------------------------------------------------------------------------------------------------------|------------------|-----|--------|--------|-----|--------|
-| Milestone      | Activity                                                                                                               | Start            | End | Effort | Start  | End | Effort |
-| Iteration 1    | As a user, I want to be able to navigate the app using an intuitive interface                                          |                  |     | 5      |        |     |        |
-|                | As a Developer, I would like to learn about the google engine                                                          |                  |     | 3      |        |     |        |
-|                | As a Developer, I would like to learn about google API                                                                 |                  |     | 3      |        |     |        |
-| Iteration 2    | As a user, I want to be able to log in to the app using my University of Alberta email address.                        |                  |     | 10     |        |     |        |
-|                | As a user, I want to be able to choose a class for my brainstorm                                                       |                  |     | 1      |        |     |        |
-|                | As a user, I want to be able to create a brainstorm(a study session)                                                   |                  |     | 5      |        |     |        |
-|                | As a user, I want to be able to set the number of people that can participate in my brainstorm                         |                  |     | 1      |        |     |        |
-|                | As a user, I want to be able to leave a brainstorm I am in                                                             |                  |     | 3      |        |     |        |
-|                | As a user, I want to be able to set my username                                                                        |                  |     | 1      |        |     |        |
-| Iteration 3    | As a user, I want to be able to search a list of classes available using a search bar.                                 |                  |     | 1      |        |     |        |
-|                | As a user, I want to be able to set a location for my brainstorm                                                       |                  |     | 1      |        |     |        |
-|                | As a user, my brainstorms and changes should be pushed to a server and be viewable to others using the app             |                  |     | 5      |        |     |        |
-|                | As a user, I want to be able to join existing brainstorms                                                              |                  |     | 3      |        |     |        |
-|                | The system shall only let users with an ualberta account login into the app                                            |                  |     | 1      |        |     |        |
-| Iteration 4    | As a user, I want to be able to chat with other users in the same brainstorm                                           |                  |     | 10     |        |     |        |
-|                | As a user, I want to be able to change the location of my brainstorm                                                   |                  |     | 3      |        |     |        |
-|                | As a user I want to be able to set the times for the brainstorm                                                        |                  |     | 1      |        |     |        |
-|                | As a user, I want to be able to change the number of people that can join my brainstorm                                |                  |     | 1      |        |     |        |
-| Iteration 5    | As a user, I want to be able to view the location of brainstorms on a map                                              |                  |     | 8      |        |     |        |
-|                | As a user, I want to be able to report abusers of the app                                                              |                  |     | 3      |        |     |        |
-|                | The system shall limit the classes users can create brainstorms in to those classes that they are actually enrolled in |                  |     | 8      |        |     |        |
-| Iteration 6    | As a user, I want to be able to edit my profile name and image                                                         |                  |     | 5      |        |     |        |
-|                | As a user, I want to be able to post an image for my profile                                                           |                  |     | 5      |        |     |        |
-|                | As a user, I want to be able to send images through the chat                                                           |                  |     | 3      |        |     |        |
-|                | As a user, I want to be able to change my username                                                                     |                  |     | 1      |        |     |        |
-|                | As an administrator, I want to be able to ban users                                                                    |                  |     | 5      |        |     |        |
+|                  |                                                                                                              
+| Iteration 1    | As a user, I want to be able to navigate the app using a user interface                                          |         H         |    5 |      |        |   
+|        |                
+| Iteration 2    | As a user, I want to be able to log in to the app using my University of Alberta email address and my password.                        |          H        |  8   |     |        |     |        |
+|                | As a user, I want to be able to view a list of all channels that I can subscribe to.                                                       |        H          |  3   |       |        |     |        |
+|                | As a user, I want to add/remove channels from my channels screen.                                                   |         H         |  8   |      |        |     |        |
+|                | As a user, I want to be able to change my default username (which is their ccid) from my profile page.                         |       M           |   8  |     |        |     |        |
+|                | As a user, I want to activate and deactivate channels on my channels screen so that I only receive notifications from active channels.                                                             |      M            |  3   |       |        |     |        |
+|                    |     |        |
+| Iteration 3    | As a user, I want to be able to search a list of all channels available for subscription using a search bar. Exact or closely matched channels will appear at the top of the list(if any exist, i.e a fuzzy search).                                  |      M            |   1  |      |        |     |        |
+|                | As a user, I want to be able to make posts in a channel that I am subscribed to.                                                        |          H        |   5  |       |        |     |        |
+|                | As a user, my messages posted in a channel will be pushed to a server and be viewable to others subscribed to the same channel.             |           H       |    10 |       |        |     |        |
+|                | As a user, I want to be able to view other user’s profile details such as their profile image and username by clicking on their username.  Their email address will also be displayed if they change their username to something other than their ccid.                                                               |       M           |   1  |       |        |     |        |
+|                |        |     |        |
+| Iteration 4    | As a user, I want to be able to attach pictures to my posts in channels and connections from my phone’s gallery or by taking a new picture with the camera                                            |      M            |    3 |      |        |     |        |
+|                | As a user, I want to be able to see which users are on campus and online.                                                   |      H            |   10  |       |        |     |        |
+|                | As a user, I want to be able to see which users are online.                                                        |       H           |  10   |       |        |     |        |
+|                |        |     |        |
+| Iteration 5    | As a user, I want to be able to send a request to other users to chat privately(i.e. request a connection).                                              |       H           |   5  |       |        |     |        |
+|                | As a user, I want to be able to receive requests from other users to chat privately(i.e. accept a connection)                                                               |         H         |    5 |      |        |     |        |
+|                | As a user, I want to be able to chat with other users privately(i.e. through a connection) if they accept my request. |            H      |   5  |       |        |     |        |
+ | As a user, I want to be able to see a list of people in my connections list sorted by who was interacted with last.                                                         |        M          |   3  |       |        |     |        |
+|                |  |     |        |
+| Iteration 6               | As a user, I only want to load 20 messages at a time upon entering the channel-screen.                                                           |        M          |   8  |      |        |     |        |
+|                | As a user, I want to be able to receive notifications from channels.                                                                     |       M           |  5   |      |        |     |        |
+|                | As a user, I want to see the timestamp of all chat messages.                                                                    |       M           | 3    |     |        |     |        |
+|                | As a user, I want to change my default image in the profile page to a photo either taken with the phone’s camera or from the the phone’s gallery.                                                                    |          M        | 3    |      |        |     |        |
