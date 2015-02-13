@@ -6,4 +6,5 @@ Welcome to the ClassDiscuss wiki!
 [Iteration Plan Version 2 (Sprint 1)](https://github.com/cfudge/ClassDiscuss/wiki/Iteration-Plan-Version-2)           
 [Requirements Document] (https://github.com/cfudge/ClassDiscuss/wiki/New-Requirements-Document)          
 [Release Burndown] (https://github.com/cfudge/ClassDiscuss/wiki/Release-Burndown)        
-[Iteration Burndowns] (https://github.com/cfudge/ClassDiscuss/wiki/Iteration-Burndown)    
+[Iteration Burndowns] (https://github.com/cfudge/ClassDiscuss/wiki/Iteration-Burndown)                        
+[Story Map] (https://github.com/cfudge/ClassDiscuss/wiki/Story-Map)   
