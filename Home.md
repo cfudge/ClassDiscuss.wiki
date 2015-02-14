@@ -8,5 +8,7 @@ Welcome to the ClassDiscuss wiki!
 [Release Burndown] (https://github.com/cfudge/ClassDiscuss/wiki/Release-Burndown)        
 [Iteration Burndowns] (https://github.com/cfudge/ClassDiscuss/wiki/Iteration-Burndown)                        
 [Story Map] (https://github.com/cfudge/ClassDiscuss/wiki/Story-Map)
-[sprint 2] (https://github.com/cfudge/ClassDiscuss/wiki/sprint-2)
-[sprint1 acceptance test] (https://github.com/cfudge/ClassDiscuss/wiki/acceptance-test  ) 
+
+[Sprint 2] (https://github.com/cfudge/ClassDiscuss/wiki/sprint-2)
+
+[Sprint1 acceptance test] (https://github.com/cfudge/ClassDiscuss/wiki/acceptance-test  ) 
