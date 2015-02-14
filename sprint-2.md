@@ -42,3 +42,14 @@ If there are any resulting race conditions, they will need to be dealt with.
 
 Write code to push the new profile information to the server, overwriting any existing information associated with the same ccid. 
 
+
+
+9. As a user, I want to be able to view other user’s profile details such as their profile image and username by clicking on their username.  Their email address will also be displayed if they change their username to something other than their ccid. 1 point
+
+	acceptance Criteria: Clicking on the user’s username will display a new screen that contains all of their user profile information.
+
+Tasks: 
+
+An activity that displays this information must be created. 
+This activity must be made accessible from any chat by tapping on the username associated with the post.
+The activity needs to be able to pull all of the information related to the user from the database on google engine.
