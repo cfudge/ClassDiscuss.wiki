@@ -1,3 +1,7 @@
 The iteration burndown is being created using https://www.burndownfortrello.com/.
 
 The board is called "401 class discuss" and can be found [here](https://trello.com/b/oont3E1a/401-class-discuss).
+
+
+Sprint 1 Burndown
+![Sprint 1 Burndown](https://raw.githubusercontent.com/cfudge/ClassDiscuss/master/ClassDiscuss/sprint1Burndown.png)
