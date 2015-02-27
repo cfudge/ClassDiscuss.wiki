@@ -2,5 +2,5 @@
 [January 22, 2015](https://github.com/cfudge/ClassDiscuss/wiki/Meeting-Minutes-January-22,-2015)  
 [January 23, 2015](https://github.com/cfudge/ClassDiscuss/wiki/January-23,-2015)  
 [January 30, 2015](https://github.com/cfudge/ClassDiscuss/wiki/January-30,-2015)  
-[February 6, 2015](https://github.com/cfudge/ClassDiscuss/wiki/Meeting-Minutes-Feb-6)
+[February 6, 2015](https://github.com/cfudge/ClassDiscuss/wiki/Meeting-Minutes-Feb-6)  
 [February 27, 2015](https://github.com/cfudge/ClassDiscuss/wiki/Meeting-Minutes-Feb-27)
