@@ -1,1 +1,2 @@
-[Story Map](https://github.com/cfudge/ClassDiscuss/raw/master/ClassDiscuss/StoryMap.png)
+[Story Map](https://github.com/cfudge/ClassDiscuss/raw/master/ClassDiscuss/StoryMap.png)                   
+[Story Map (Updated for new requirements)](https://github.com/cfudge/ClassDiscuss/raw/master/ClassDiscuss/StoryMap2.png)
