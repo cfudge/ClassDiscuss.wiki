@@ -1,1 +1,2 @@
-![UML Class Diagram for Nim (formerly Class Discuss)](http://s10.postimg.org/ql2ws71m1/UML.png)
+![UML Class Diagram for Nim (formerly Class Discuss)](http://s23.postimg.org/e9zw1bsd7/UML.png)
+![Sequence Diagram](http://s23.postimg.org/o3h3e4uhn/sequence_diagram.png)
