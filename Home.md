@@ -12,3 +12,5 @@ Welcome to the ClassDiscuss wiki!
 [Sprint 2] (https://github.com/cfudge/ClassDiscuss/wiki/sprint-2)
 
 [Sprint1 acceptance test] (https://github.com/cfudge/ClassDiscuss/wiki/acceptance-test  ) 
+
+[Sprint 3] (https://github.com/cfudge/ClassDiscuss/wiki/Sprint-3)
