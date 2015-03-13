@@ -14,3 +14,6 @@ Welcome to the ClassDiscuss wiki!
 [Sprint1 acceptance test] (https://github.com/cfudge/ClassDiscuss/wiki/acceptance-test  ) 
 
 [Sprint 3] (https://github.com/cfudge/ClassDiscuss/wiki/Sprint-3)
+
+[Sprint 4] (https://docs.google.com/a/ualberta.ca/document/d/1Qy4p7TmBnipqaxAAznF7-6TbXIrl-3SIVLP-OMIof4w/edit)
+
