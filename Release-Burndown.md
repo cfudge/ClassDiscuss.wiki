@@ -6,3 +6,4 @@ Please note that although on the burndownfortrello page, the points are labelled
 
 
 ![](https://raw.githubusercontent.com/cfudge/ClassDiscuss/master/ClassDiscuss/ReleaseSprint3.jpg) 
+
