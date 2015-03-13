@@ -7,3 +7,9 @@ The board is called "401 class discuss" and can be found [here](https://trello.c
 
 
 ![Sprint 1 Burndown](https://raw.githubusercontent.com/cfudge/ClassDiscuss/master/ClassDiscuss/sprint1Burndown.png)
+
+
+**Sprint 3 Burndown**
+
+
+![Sprint 3 Burndown](https://raw.githubusercontent.com/cfudge/ClassDiscuss/master/ClassDiscuss/Sprint3Iteration.jpg)
