@@ -7,3 +7,4 @@
 [March 6, 2015](https://github.com/cfudge/ClassDiscuss/wiki/Meeting-Minutes-Mar-6)  
 [March 13, 2015](https://github.com/cfudge/ClassDiscuss/wiki/March-13,-2015)  
 [March 20, 2015](https://github.com/cfudge/ClassDiscuss/wiki/Meeting-Minutes,-March-20)
+[March 27, 2015](https://github.com/cfudge/ClassDiscuss/wiki/March-27,-2015)
