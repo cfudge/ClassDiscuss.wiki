@@ -20,10 +20,8 @@ The board is called "401 class discuss" and can be found [here](https://trello.c
 
 ![Sprint 4 Burndown](https://raw.githubusercontent.com/cfudge/ClassDiscuss/master/ClassDiscuss/image.png)
 
-Full data for sprint 4 can be found at:
-https://docs.google.com/a/ualberta.ca/spreadsheets/d/1nscS-wzUWXr5VZM2pPr1xXwJALzsSLPbQYTAPo7FAQ0/edit?usp=sharing
+Full data for sprint 4 can be found [here](https://docs.google.com/a/ualberta.ca/spreadsheets/d/1nscS-wzUWXr5VZM2pPr1xXwJALzsSLPbQYTAPo7FAQ0/edit?usp=sharing)
 
 ![Sprint 5 Burndown](https://raw.githubusercontent.com/cfudge/ClassDiscuss/master/ClassDiscuss/sprint5.png)
 
-Full data for sprint 4 can be found at:
-https://docs.google.com/a/ualberta.ca/spreadsheets/d/1je8EgczNmG3zyuLe2Wx8sKpVUvkYFWsZOhD_GKWFOrw/edit?usp=sharing
+Full data for sprint 4 can be found [here](https://docs.google.com/a/ualberta.ca/spreadsheets/d/1je8EgczNmG3zyuLe2Wx8sKpVUvkYFWsZOhD_GKWFOrw/edit?usp=sharing)
