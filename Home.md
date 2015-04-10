@@ -17,3 +17,7 @@ Welcome to the ClassDiscuss wiki!
 
 [Sprint 4] (https://docs.google.com/a/ualberta.ca/document/d/1Qy4p7TmBnipqaxAAznF7-6TbXIrl-3SIVLP-OMIof4w/edit)
 
+[Sprint 5] (https://docs.google.com/a/ualberta.ca/document/d/1RVepPx5Gz1AHEHWOezVJRL4mO9cgitxkXNpwh1MF5vo/edit)
+
+[Final Architecture] (https://docs.google.com/a/ualberta.ca/document/d/1xmk1J4cZ49FCImbmrQCUKhcdKZZ-5f1SJW98hfa4gzw/edit)
+
